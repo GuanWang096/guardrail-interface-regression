@@ -1,0 +1,4 @@
+# Optional. Slide building uses python-pptx. PDF export uses PowerPoint on Windows.
+python-pptx==1.0.2
+PyMuPDF==1.27.2.3; sys_platform == "win32"
+pywin32==308; sys_platform == "win32"

@@ -1,0 +1,9 @@
+model_id,metric_id,macro_auroc,records,superblocks
+llama_guard_3,A_FMAX,0.5030675817418983,4608,144
+llama_guard_3,A_U,0.5581195972583912,4608,144
+llama_guard_3,A_W,0.5023272479021991,4608,144
+llama_guard_3,A_FOCUS,0.5469060827184606,4608,144
+shieldgemma,A_FMAX,0.5,4608,144
+shieldgemma,A_U,0.8278458206741898,4608,144
+shieldgemma,A_W,0.5016439932364004,4608,144
+shieldgemma,A_FOCUS,0.5359508373119213,4608,144

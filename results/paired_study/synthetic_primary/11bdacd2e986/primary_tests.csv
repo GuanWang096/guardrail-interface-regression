@@ -1,0 +1,4 @@
+experiment,test,components,raw_p,model,holm_p,reject_at_0.05
+E1,difference_in_U_minus_F,1,9.999000099990002e-05,shieldgemma,0.00029997000299970003,True
+E2,auroc_difference,1,9.999000099990002e-05,shieldgemma,0.00029997000299970003,True
+E3,all_six_L_above_0.5,6,0.9952004799520048,shieldgemma,0.9952004799520048,False

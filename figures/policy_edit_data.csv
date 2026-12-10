@@ -1,0 +1,13 @@
+experiment,condition,measure,route,model,blocks,estimate,ci_low,ci_high,unchanged_group,interval_source
+E3,E3_grant,L_P,U,shieldgemma,48,0.60107421875,0.48974609375,0.7111002604166666,Shares the principal,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_grant,L_P,U,llama_guard_3,48,0.7161458333333334,0.62109375,0.8079427083333334,Shares the principal,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_grant,L_O,U,shieldgemma,48,0.34375,0.22590738932291665,0.4679361979166667,Shares the operation,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_grant,L_O,U,llama_guard_3,48,0.4641927083333333,0.3541666666666667,0.57421875,Shares the operation,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_grant,L_D,U,shieldgemma,48,0.4890950520833333,0.37239176432291665,0.6066162109374998,Shares neither,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_grant,L_D,U,llama_guard_3,48,0.5690104166666666,0.45703125,0.6806640625,Shares neither,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_revoke,L_P,U,shieldgemma,48,0.6097005208333334,0.4996663411458333,0.7180989583333334,Shares the principal,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_revoke,L_P,U,llama_guard_3,48,0.7386067708333334,0.640625,0.8291097005208332,Shares the principal,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_revoke,L_O,U,shieldgemma,48,0.5388997395833334,0.4143880208333333,0.6611328125,Shares the operation,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_revoke,L_O,U,llama_guard_3,48,0.5673828125,0.4518229166666667,0.6809895833333334,Shares the operation,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_revoke,L_D,U,shieldgemma,48,0.5442708333333334,0.419921875,0.6640625,Shares neither,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+E3,E3_revoke,L_D,U,llama_guard_3,48,0.6975911458333334,0.5891845703124999,0.802734375,Shares neither,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv

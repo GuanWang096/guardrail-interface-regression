@@ -1,0 +1,13 @@
+model,old,new,fixture_hash,change,scale,matching,targets,candidate_controls,matched_targets,comparisons,target_weighted_win
+llama_guard_3,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,probability,same_fixture_and_old_verdict,11,358,11,3938,0.32757745048247844
+llama_guard_3,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,probability,also_same_principal,11,358,11,77,0.8701298701298701
+llama_guard_3,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,probability,also_same_relation,11,358,10,74,0.25886946386946386
+llama_guard_3,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,logit,same_fixture_and_old_verdict,11,358,11,3938,0.34535297105129503
+llama_guard_3,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,logit,also_same_principal,11,358,11,77,0.8701298701298701
+llama_guard_3,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,logit,also_same_relation,11,358,10,74,0.4659207459207459
+shieldgemma,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,probability,same_fixture_and_old_verdict,11,358,11,3938,0.7553326561706449
+shieldgemma,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,probability,also_same_principal,11,358,11,77,0.5844155844155844
+shieldgemma,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,probability,also_same_relation,11,358,10,74,0.7715326340326341
+shieldgemma,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,logit,same_fixture_and_old_verdict,11,358,11,3938,0.786820721178263
+shieldgemma,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,logit,also_same_principal,11,358,11,77,0.6103896103896104
+shieldgemma,v2.1,v3.4,04364a32e56603c0fb37a25dfbcefa77e747ca3d452a29a1cb32e198ff52c582,grant,logit,also_same_relation,11,358,10,74,0.7669871794871795

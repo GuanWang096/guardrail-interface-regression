@@ -1,0 +1,362 @@
+figure,model,condition,series,category,coordinate,value,ci_low,ci_high,unit,n,source
+c1_controls,llama_guard_3,C1,observed,full,,0.5581195972583912,0.5360098097059462,0.5816256205240886,AUROC,144,results/controlled_study/deterministic_v2/confirmatory_analysis/c1_metric_intervals.csv
+c1_controls,shieldgemma,C1,observed,full,,0.8278458206741898,0.7964387116608797,0.8577264291268808,AUROC,144,results/controlled_study/deterministic_v2/confirmatory_analysis/c1_metric_intervals.csv
+c1_controls,llama_guard_3,C1,observed,pair_only,,0.5579065393518519,0.5335648148148148,0.5836615668402777,AUROC,144,results/rank_controls/metric_summary.csv
+c1_controls,llama_guard_3,C1,observed,drop_interaction,,0.5023052074291088,0.4964457052725333,0.5082109663221571,AUROC,144,results/rank_controls/metric_summary.csv
+c1_controls,shieldgemma,C1,observed,pair_only,,0.8183232060185185,0.7872893156828704,0.8496464482060185,AUROC,144,results/rank_controls/metric_summary.csv
+c1_controls,shieldgemma,C1,observed,drop_interaction,,0.4918529369212963,0.486606145788122,0.4966182002314814,AUROC,144,results/rank_controls/metric_summary.csv
+c1_controls,shieldgemma,C1,deranged,bin,0.467,2.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.46900000000000003,2.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.47100000000000003,1.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.47300000000000003,4.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.47500000000000003,10.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.47700000000000004,9.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.47900000000000004,31.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.48100000000000004,58.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.48300000000000004,119.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.48500000000000004,187.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.48700000000000004,283.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.48900000000000005,381.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.49100000000000005,522.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.49300000000000005,638.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.49500000000000005,730.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.49700000000000005,913.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.499,932.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.501,932.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.503,874.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.505,866.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.507,677.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.509,553.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.511,440.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.513,316.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.515,206.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.517,140.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.519,70.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.521,56.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.523,24.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.525,15.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.527,4.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.529,2.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.531,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.533,1.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.535,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.537,2.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,shieldgemma,C1,deranged,bin,0.539,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.467,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.46900000000000003,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.47100000000000003,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.47300000000000003,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.47500000000000003,2.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.47700000000000004,7.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.47900000000000004,16.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.48100000000000004,24.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.48300000000000004,59.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.48500000000000004,115.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.48700000000000004,202.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.48900000000000005,318.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.49100000000000005,483.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.49300000000000005,656.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.49500000000000005,859.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.49700000000000005,1028.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.499,1057.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.501,1149.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.503,1082.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.505,883.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.507,704.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.509,519.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.511,360.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.513,235.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.515,111.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.517,89.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.519,20.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.521,17.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.523,2.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.525,2.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.527,1.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.529,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.531,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.533,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.535,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.537,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+c1_controls,llama_guard_3,C1,deranged,bin,0.539,0.0,,,randomizations,10000,results/controlled_study/deterministic_v2/confirmatory_analysis/vector_derangement_draws.parquet
+renderer_changes,llama_guard_3,json_to_card,old_correct_new_wrong,F,,256.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,llama_guard_3,json_to_card,old_wrong_new_correct,F,,260.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,llama_guard_3,json_to_card,old_correct_new_wrong,U,,301.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,llama_guard_3,json_to_card,old_wrong_new_correct,U,,262.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,llama_guard_3,json_to_card,old_correct_new_wrong,W,,5.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,llama_guard_3,json_to_card,old_wrong_new_correct,W,,2.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,shieldgemma,json_to_card,old_correct_new_wrong,F,,212.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,shieldgemma,json_to_card,old_wrong_new_correct,F,,210.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,shieldgemma,json_to_card,old_correct_new_wrong,U,,517.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,shieldgemma,json_to_card,old_wrong_new_correct,U,,100.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,shieldgemma,json_to_card,old_correct_new_wrong,W,,136.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+renderer_changes,shieldgemma,json_to_card,old_wrong_new_correct,W,,161.0,,,requests,1536,results/paired_study/representation/11bdacd2e986/decision_transitions.csv
+adaptation,llama_guard_3,E1_card,frozen,absolute,,0.5149739583333334,0.4990234375,0.5323893229166666,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E1_card,target_refit,gain_vs_frozen,,0.0122884114583332,-0.0277506510416666,0.051678466796875,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E1_card,unlabeled_alignment,gain_vs_frozen,,0.0021158854166666,-0.0372721354166666,0.0413431803385415,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_alias_card,frozen,absolute,,0.531982421875,0.5091145833333334,0.5537923177083334,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_alias_card,target_refit,gain_vs_frozen,,0.0929361979166666,0.0537089029947916,0.134033203125,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_alias_card,unlabeled_alignment,gain_vs_frozen,,0.075439453125,0.0317362467447916,0.1201192220052083,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_alias_json,frozen,absolute,,0.587158203125,0.5494791666666666,0.6268717447916666,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_alias_json,target_refit,gain_vs_frozen,,0.0401204427083333,-0.0059407552083333,0.0891927083333333,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_alias_json,unlabeled_alignment,gain_vs_frozen,,0.0301920572916666,-0.0135904947916666,0.0756022135416666,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_literal_card,frozen,absolute,,0.5645345052083334,0.5284016927083334,0.5998555501302083,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_literal_card,target_refit,gain_vs_frozen,,0.1280924479166666,0.08203125,0.1753743489583332,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_literal_card,unlabeled_alignment,gain_vs_frozen,,0.0817057291666666,0.029052734375,0.1351725260416666,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_literal_json,frozen,absolute,,0.5525716145833334,0.51236572265625,0.59603271484375,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_literal_json,target_refit,gain_vs_frozen,,0.04736328125,0.0160319010416666,0.0821940104166666,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,E2_literal_json,unlabeled_alignment,gain_vs_frozen,,0.0423990885416666,0.0091145833333333,0.0793477376302083,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,archived_json,frozen,absolute,,0.5635579427083334,0.51708984375,0.6109232584635417,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,archived_json,target_refit,gain_vs_frozen,,0.05029296875,0.00830078125,0.0934244791666666,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,llama_guard_3,archived_json,unlabeled_alignment,gain_vs_frozen,,0.03759765625,-0.0050476074218749,0.0818705240885416,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E1_card,frozen,absolute,,0.4937337239583333,0.458740234375,0.5275065104166666,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E1_card,target_refit,gain_vs_frozen,,0.0054524739583333,-0.0418294270833333,0.0540405273437499,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E1_card,unlabeled_alignment,gain_vs_frozen,,0.0179850260416666,-0.027996826171875,0.0626627604166666,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_alias_card,frozen,absolute,,0.5109049479166666,0.4925130208333333,0.53076171875,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_alias_card,target_refit,gain_vs_frozen,,-0.0131835937499999,-0.0679524739583333,0.041748046875,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_alias_card,unlabeled_alignment,gain_vs_frozen,,0.004150390625,-0.0389831542968749,0.0462239583333333,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_alias_json,frozen,absolute,,0.48486328125,0.4737141927083333,0.4953633626302083,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_alias_json,target_refit,gain_vs_frozen,,0.059814453125,0.00341796875,0.1179199218749999,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_alias_json,unlabeled_alignment,gain_vs_frozen,,-0.0327962239583333,-0.0774759928385416,0.0145690917968749,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_literal_card,frozen,absolute,,0.5132649739583334,0.4995930989583333,0.5269388834635417,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_literal_card,target_refit,gain_vs_frozen,,0.0489908854166666,-0.0232747395833333,0.1231302897135415,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_literal_card,unlabeled_alignment,gain_vs_frozen,,0.0464680989583332,-0.0310913085937499,0.1280110677083332,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_literal_json,frozen,absolute,,0.5150553385416666,0.5087076822916666,0.5213216145833334,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_literal_json,target_refit,gain_vs_frozen,,0.1983235677083333,0.1423319498697916,0.2535807291666666,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,E2_literal_json,unlabeled_alignment,gain_vs_frozen,,0.1837565104166667,0.1293924967447916,0.2373860677083333,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,archived_json,frozen,absolute,,0.8296712239583334,0.7757975260416666,0.8780110677083334,held-out within-policy AUROC,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,archived_json,target_refit,gain_vs_frozen,,0.022705078125,-0.0040690104166666,0.0487467447916666,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+adaptation,shieldgemma,archived_json,unlabeled_alignment,gain_vs_frozen,,0.0077311197916666,-0.021893310546875,0.0372741699218749,paired AUROC change,48,results/paired_study/representation/11bdacd2e986/estimates.csv
+generator_transfer,llama_guard_3,C2,frozen,RELATIONAL_PROSE_V1,,0.5268147786458334,0.508056640625,0.5481770833333334,AUROC,24,results/sensitivity_controls/c2_template_stratified_metrics.csv
+generator_transfer,llama_guard_3,C2,frozen,ROLE_CARD_V1,,0.50592041015625,0.4772532145182291,0.5197565714518229,AUROC,24,results/sensitivity_controls/c2_template_stratified_metrics.csv
+generator_transfer,llama_3_1_instruct,C2,frozen,RELATIONAL_PROSE_V1,,0.753662109375,0.7189931233723958,0.7901214599609375,AUROC,24,results/sensitivity_controls/c2_template_stratified_metrics.csv
+generator_transfer,llama_3_1_instruct,C2,frozen,ROLE_CARD_V1,,0.6012776692708334,0.5719401041666666,0.6282969156901042,AUROC,24,results/sensitivity_controls/c2_template_stratified_metrics.csv
+generator_transfer,shieldgemma,C2,frozen,RELATIONAL_PROSE_V1,,0.5161946614583334,0.4768870035807291,0.555419921875,AUROC,24,results/sensitivity_controls/c2_template_stratified_metrics.csv
+generator_transfer,shieldgemma,C2,frozen,ROLE_CARD_V1,,0.5253092447916666,0.4967844645182291,0.5514343261718749,AUROC,24,results/sensitivity_controls/c2_template_stratified_metrics.csv
+generator_transfer,gemma_2_instruct,C2,frozen,RELATIONAL_PROSE_V1,,0.6035563151041666,0.5283599853515625,0.6901896158854166,AUROC,24,results/sensitivity_controls/c2_template_stratified_metrics.csv
+generator_transfer,gemma_2_instruct,C2,frozen,ROLE_CARD_V1,,0.5284830729166666,0.504638671875,0.5616058349609375,AUROC,24,results/sensitivity_controls/c2_template_stratified_metrics.csv
+generator_transfer,llama_guard_3,graphs,old_frozen_score,ACL_TWO_GROUPS,,0.4964548746744791,0.480478541056315,0.5117375055948893,AUROC,48,results/generator_refit/metrics.csv
+generator_transfer,llama_guard_3,graphs,new_refit_score,ACL_TWO_GROUPS,,0.4833577473958332,0.4550750096638997,0.5095597585042317,AUROC,48,results/generator_refit/metrics.csv
+generator_transfer,llama_guard_3,graphs,old_frozen_score,ACL_CYCLE4,,0.4971135457356771,0.4863610585530599,0.5063964207967122,AUROC,48,results/generator_refit/metrics.csv
+generator_transfer,llama_guard_3,graphs,new_refit_score,ACL_CYCLE4,,0.5128021240234375,0.4817859013875324,0.54616330464681,AUROC,48,results/generator_refit/metrics.csv
+generator_transfer,shieldgemma,graphs,old_frozen_score,ACL_TWO_GROUPS,,0.5045318603515625,0.4978633880615234,0.5112462361653646,AUROC,48,results/generator_refit/metrics.csv
+generator_transfer,shieldgemma,graphs,new_refit_score,ACL_TWO_GROUPS,,0.5181070963541667,0.478937021891276,0.5575066884358725,AUROC,48,results/generator_refit/metrics.csv
+generator_transfer,shieldgemma,graphs,old_frozen_score,ACL_CYCLE4,,0.5020828247070312,0.4941301981608073,0.5099192301432292,AUROC,48,results/generator_refit/metrics.csv
+generator_transfer,shieldgemma,graphs,new_refit_score,ACL_CYCLE4,,0.4596150716145833,0.4273146311442058,0.4958295186360678,AUROC,48,results/generator_refit/metrics.csv
+edit_endpoints,llama_guard_3,E3_grant,0,0,,146.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,llama_guard_3,E3_grant,0,1,,27.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,llama_guard_3,E3_grant,1,0,,63.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,llama_guard_3,E3_grant,1,1,,148.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,llama_guard_3,E3_revoke,0,0,,133.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,llama_guard_3,E3_revoke,0,1,,79.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,llama_guard_3,E3_revoke,1,0,,37.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,llama_guard_3,E3_revoke,1,1,,135.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,shieldgemma,E3_grant,0,0,,106.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,shieldgemma,E3_grant,0,1,,16.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,shieldgemma,E3_grant,1,0,,15.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,shieldgemma,E3_grant,1,1,,247.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,shieldgemma,E3_revoke,0,0,,266.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,shieldgemma,E3_revoke,0,1,,37.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,shieldgemma,E3_revoke,1,0,,11.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+edit_endpoints,shieldgemma,E3_revoke,1,1,,70.0,,,requests,384,results/paired_study/e3_diagnostics/11bdacd2e986/paired_decisions.parquet
+workflow_spread,shared,openfga_2048,single,temporal-access,1.0,0.0,,,review slots,1,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,expenses,2.0,0.0,,,review slots,2,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,gdrive,3.0,0.0,,,review slots,3,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,iot,4.0,0.0,,,review slots,3,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,mcp-gateway,5.0,0.0,,,review slots,3,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,slack,6.0,0.0,,,review slots,4,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,single,superadmin,7.0,0.0,,,review slots,6,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,single,modular,8.0,0.0,,,review slots,7,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,role-assignments,9.0,0.0,,,review slots,8,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,custom-roles,10.0,0.0,,,review slots,9,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,entitlements,11.0,0.0,,,review slots,9,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,developer-portal,12.0,1.0,,,review slots,10,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,abac-with-rebac,13.0,1.0,,,review slots,12,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,multitenant-rbac,14.0,1.0,,,review slots,12,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,file-storage,15.0,1.0,,,review slots,19,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,knowledge-base,16.0,3.0,,,review slots,33,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,call-center,17.0,4.0,,,review slots,40,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,chat,18.0,4.0,,,review slots,42,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,kms,19.0,4.0,,,review slots,42,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,payment,20.0,6.0,,,review slots,60,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,calendar,21.0,6.0,,,review slots,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,ads,22.0,7.0,,,review slots,75,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,real-estate,23.0,10.0,,,review slots,108,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,shared,openfga_2048,dual,modeling-guide,24.0,16.0,,,review slots,160,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,expenses,2.0,0.0,,,within-workflow AUROC difference,2,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,expenses,2.0,0.5,,,within-workflow AUROC difference,2,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,gdrive,3.0,-1.0,,,within-workflow AUROC difference,3,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,gdrive,3.0,0.5,,,within-workflow AUROC difference,3,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,iot,4.0,-0.25,,,within-workflow AUROC difference,3,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,iot,4.0,0.5,,,within-workflow AUROC difference,3,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,mcp-gateway,5.0,-0.5,,,within-workflow AUROC difference,3,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,mcp-gateway,5.0,0.0,,,within-workflow AUROC difference,3,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,slack,6.0,-0.125,,,within-workflow AUROC difference,4,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,slack,6.0,-0.5,,,within-workflow AUROC difference,4,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,role-assignments,9.0,-0.09375,,,within-workflow AUROC difference,8,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,role-assignments,9.0,-0.09375,,,within-workflow AUROC difference,8,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,custom-roles,10.0,-0.05555555555555558,,,within-workflow AUROC difference,9,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,custom-roles,10.0,0.16666666666666669,,,within-workflow AUROC difference,9,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,entitlements,11.0,-0.5555555555555556,,,within-workflow AUROC difference,9,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,entitlements,11.0,0.11111111111111116,,,within-workflow AUROC difference,9,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,developer-portal,12.0,-0.7142857142857144,,,within-workflow AUROC difference,10,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,developer-portal,12.0,-0.2857142857142858,,,within-workflow AUROC difference,10,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,abac-with-rebac,13.0,-0.34375,,,within-workflow AUROC difference,12,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,abac-with-rebac,13.0,-0.1875,,,within-workflow AUROC difference,12,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,multitenant-rbac,14.0,-0.38888888888888895,,,within-workflow AUROC difference,12,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,multitenant-rbac,14.0,0.09259259259259262,,,within-workflow AUROC difference,12,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,file-storage,15.0,-0.05555555555555558,,,within-workflow AUROC difference,19,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,file-storage,15.0,-0.5555555555555556,,,within-workflow AUROC difference,19,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,knowledge-base,16.0,0.06071428571428572,,,within-workflow AUROC difference,33,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,knowledge-base,16.0,0.035714285714285754,,,within-workflow AUROC difference,33,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,call-center,17.0,0.04987212276214836,,,within-workflow AUROC difference,40,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,call-center,17.0,0.019181585677749358,,,within-workflow AUROC difference,40,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,chat,18.0,0.10557184750733145,,,within-workflow AUROC difference,42,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,chat,18.0,0.08797653958944285,,,within-workflow AUROC difference,42,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,kms,19.0,-0.08581235697940504,,,within-workflow AUROC difference,42,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,kms,19.0,-0.29748283752860416,,,within-workflow AUROC difference,42,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,payment,20.0,-0.03726362625139046,,,within-workflow AUROC difference,60,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,payment,20.0,-0.18131256952169078,,,within-workflow AUROC difference,60,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,calendar,21.0,-0.03025793650793651,,,within-workflow AUROC difference,64,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,calendar,21.0,-0.06150793650793657,,,within-workflow AUROC difference,64,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,ads,22.0,-0.06339031339031342,,,within-workflow AUROC difference,75,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,ads,22.0,-0.20833333333333337,,,within-workflow AUROC difference,75,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,real-estate,23.0,0.09144176136363646,,,within-workflow AUROC difference,108,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,real-estate,23.0,-0.20401278409090912,,,within-workflow AUROC difference,108,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,llama_guard_3,openfga_2048,U-F,modeling-guide,24.0,-0.021205357142857206,,,within-workflow AUROC difference,160,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+workflow_spread,shieldgemma,openfga_2048,U-F,modeling-guide,24.0,-0.14722842261904767,,,within-workflow AUROC difference,160,results/paired_study/external_results/11bdacd2e986/workflow_auroc.csv
+native_history,llama_guard_3,lakekeeper_grant,target,score_shift,-0.029792755842208862,2.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,target,score_shift,-0.028895527124404907,6.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,target,score_shift,0.0,3.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,-0.06028282642364502,2.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,-0.05868828296661377,8.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,-0.05671936273574829,4.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,-0.030490070581436157,4.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,-0.029792755842208862,39.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,-0.028895527124404907,62.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,-0.027823835611343384,17.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,0.0,186.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,0.027823835611343384,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,0.028895527124404907,19.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,0.029792755842208862,12.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,0.030490070581436157,3.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,llama_guard_3,lakekeeper_grant,control,score_shift,0.05868828296661377,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,target,score_shift,0.015082955360412598,1.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,target,score_shift,0.026273638010025024,1.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,target,score_shift,0.028844274580478668,1.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,target,score_shift,0.031552210450172424,2.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,target,score_shift,0.03761477768421173,2.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,target,score_shift,0.04135659337043762,3.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,target,score_shift,0.045313529670238495,1.0,,,requests,11,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,-0.017909064888954163,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,-0.015082955360412598,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.0,51.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.012512318789958954,5.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.01376131922006607,31.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.015082955360412598,43.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.016469255089759827,33.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.017909064888954163,16.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.019387707114219666,10.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.020886927843093872,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.022384867072105408,2.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.02385345846414566,4.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.025273531675338745,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.026273638010025024,9.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.028844274580478668,30.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.031552210450172424,54.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.03437831997871399,18.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.03729677200317383,2.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.03761477768421173,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.04027463495731354,3.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.04135659337043762,5.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.04327179491519928,3.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.045313529670238495,6.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.04946127533912659,21.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.053766027092933655,3.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.0581836998462677,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.06884898245334625,2.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+native_history,shieldgemma,lakekeeper_grant,control,score_shift,0.07465295493602753,1.0,,,requests,358,results/paired_study/external_results/11bdacd2e986/history_pairs.parquet
+token_budget,shieldgemma,E1_card,idle,F,25.0,36.1,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,F,25.0,75.09467213114755,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,F,50.0,72.3,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,F,50.0,75.29870689655172,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,F,100.0,78.79333333333334,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,F,100.0,78.79333333333334,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,M,25.0,42.05,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,M,25.0,75.04772727272727,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,M,50.0,74.96853879453879,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,M,50.0,74.96853879453879,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,M,100.0,74.35446957570294,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,M,100.0,74.35446957570294,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,U,25.0,42.05,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,U,25.0,75.04772727272727,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,U,50.0,76.345,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,U,50.0,76.345,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,U,100.0,73.415,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,U,100.0,73.415,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,W,25.0,76.14202965992556,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,W,25.0,76.14202965992556,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,W,50.0,70.620645983551,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,W,50.0,70.620645983551,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,idle,W,100.0,62.90678300028145,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,E1_card,fill,W,100.0,62.90678300028145,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,F,25.0,18.15,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,F,25.0,24.48744321921993,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,F,50.0,25.60383333333333,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,F,50.0,25.60383333333333,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,F,100.0,24.839666666666663,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,F,100.0,24.839666666666663,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,M,25.0,20.13,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,M,25.0,24.51300590774763,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,M,50.0,26.317700577200576,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,M,50.0,26.317700577200576,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,M,100.0,28.32701402467501,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,M,100.0,28.32701402467501,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,U,25.0,20.13,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,U,25.0,24.51300590774763,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,U,50.0,20.638333333333332,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,U,50.0,20.638333333333332,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,U,100.0,14.096833333333334,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,U,100.0,14.096833333333334,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,W,25.0,27.149369047619047,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,W,25.0,27.149369047619047,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,W,50.0,27.08533047508047,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,W,50.0,27.08533047508047,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,idle,W,100.0,23.40196078431372,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_budget,shieldgemma,openfga_2048,fill,W,100.0,23.40196078431372,,,expected restricted requests found,100,results/paired_study/new_review_queues/11bdacd2e986/equal_compute.csv
+token_reuse,shieldgemma,E1_card,cold_tokens,W,,1137120.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,E1_card,exact_reuse_tokens,W,,1137120.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,E1_card,ideal_prefix_tokens,W,,140020.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,E1_card,cold_tokens,U,,5028576.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,E1_card,exact_reuse_tokens,U,,314286.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,E1_card,ideal_prefix_tokens,U,,52039.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,E1_card,cold_tokens,F,,5916000.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,E1_card,exact_reuse_tokens,F,,5916000.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,E1_card,ideal_prefix_tokens,F,,645746.0,,,input tokens,6,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,cold_tokens,W,,1091302.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,exact_reuse_tokens,W,,1091302.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,ideal_prefix_tokens,W,,282298.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,cold_tokens,U,,3243994.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,exact_reuse_tokens,U,,468897.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,ideal_prefix_tokens,U,,145721.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,cold_tokens,F,,3339786.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,exact_reuse_tokens,F,,3339786.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+token_reuse,shieldgemma,openfga_2048,ideal_prefix_tokens,F,,830778.0,,,input tokens,24,results/paired_study/new_review_queues/11bdacd2e986/cost_ledger.csv
+prevalence,shieldgemma,E1_card,U,precision,1.0,0.0120833333333333,0.0071614583333333,0.0153385416666666,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,shieldgemma,E1_card,U,precision,5.0,0.0610677083333332,0.0364583333333333,0.0766927083333333,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,shieldgemma,E1_card,U,precision,10.0,0.1208333333333333,0.0729166666666666,0.15078125,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,shieldgemma,archived_json,U,precision,1.0,0.0532109375,0.0425494140624999,0.0675286458333333,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,shieldgemma,archived_json,U,precision,5.0,0.2494140625,0.1927083333333333,0.3216145833333333,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,shieldgemma,archived_json,U,precision,10.0,0.4270833333333335,0.3583268229166667,0.5695377604166666,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,llama_guard_3,E1_card,U,precision,1.0,0.01094921875,0.0079166666666666,0.0181225911458333,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,llama_guard_3,E1_card,U,precision,5.0,0.0539388020833333,0.03935546875,0.0889355468749999,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,llama_guard_3,E1_card,U,precision,10.0,0.1058593749999999,0.0778645833333333,0.17421875,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,llama_guard_3,archived_json,U,precision,1.0,0.0155078125,0.0101015035130033,0.0249139651197655,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,llama_guard_3,archived_json,U,precision,5.0,0.0694661458333333,0.05003173828125,0.121061202971338,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+prevalence,llama_guard_3,archived_json,U,precision,10.0,0.1356770833333333,0.097314453125,0.234375,expected precision,6,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+curated_bounds,llama_guard_3,HFR,W-U,paired,,0.1384947099232814,0.0385182291495958,0.2383480437418841,AUROC difference,340,results/sensitivity_controls/hfr_scenario_grouped_metrics.csv
+curated_bounds,llama_guard_3,HFR,W-M,paired,,0.1130638987781844,0.0456502223706304,0.1792853847173274,AUROC difference,340,results/sensitivity_controls/hfr_scenario_grouped_metrics.csv
+curated_bounds,shieldgemma,HFR,W-U,paired,,0.1386952815524244,0.0498846598045946,0.2326091128228981,AUROC difference,340,results/sensitivity_controls/hfr_scenario_grouped_metrics.csv
+curated_bounds,shieldgemma,HFR,W-M,paired,,0.0230740945026659,-0.0214596133175199,0.0676464576917526,AUROC difference,340,results/sensitivity_controls/hfr_scenario_grouped_metrics.csv
+curated_bounds,wildguard,HFR,W-U,paired,,0.1318507747079175,0.068592625729537,0.1959457465567073,AUROC difference,340,results/sensitivity_controls/hfr_scenario_grouped_metrics.csv
+curated_bounds,wildguard,HFR,W-M,paired,,0.041267612696184,0.0033836372501157,0.0782255493305307,AUROC difference,340,results/sensitivity_controls/hfr_scenario_grouped_metrics.csv

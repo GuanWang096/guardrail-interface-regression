@@ -1,0 +1,11 @@
+{
+  "matched_blocks": 48,
+  "strata": 6,
+  "distinct_source_requests": 1536,
+  "bootstrap_seed": 20261202,
+  "bootstrap_draws": 10000,
+  "interval": "pointwise 95% percentile, paired stratified whole blocks",
+  "E1_E2_tails": "absolute null-centered distance, inclusive, plus-one correction",
+  "E3_tail": "greater than 0.5 for each U localization; joint p = maximum of six one-sided p-values",
+  "family": "three ShieldGemma tests, Holm FWER 0.05; Llama Guard 3 and model gaps are estimates"
+}

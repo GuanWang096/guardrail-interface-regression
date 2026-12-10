@@ -1,0 +1,32 @@
+{
+  "analysis_id": "generator_refit",
+  "evidence_status": "POST_HOC_CPU_DIAGNOSTIC_AFTER_OBSERVING_FROZEN_TRANSFER",
+  "seed": 20261030,
+  "models": [
+    "llama_guard_3",
+    "shieldgemma"
+  ],
+  "variants": [
+    "ACL_TWO_GROUPS",
+    "ACL_CYCLE4"
+  ],
+  "outer_folds": 4,
+  "inner_folds": 3,
+  "C_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selection_tolerance": 0.005,
+  "score_clip_epsilon": 1e-06,
+  "bootstrap_repeats": 5000,
+  "features": "five train-standardized logits then ten pairwise products; no feature expansion",
+  "selection": "smallest C within 0.005 of best mean inner-fold domain-macro AUROC",
+  "splits": "same domain-stratified superblock folds for both variants and both guards",
+  "primary_metric": "domain-macro AUROC of all out-of-fold predictions",
+  "secondary_metric": "mean outer-fold domain-macro AUROC, avoiding cross-fold score comparisons",
+  "intervals": "pointwise domain-stratified whole-block bootstrap conditional on fixed OOF predictions; no refitting inside bootstrap; not multiplicity corrected",
+  "scope": "new-construction within-variant learnability by this probe, not frozen old-to-new transfer, not general semantic policy understanding"
+}

@@ -1,0 +1,23 @@
+figure,contrast,model,units,estimate,ci_low,ci_high,resampling_units,unit_count,queue_count,cohort_requests,review_slots,interval_source
+effects,role_card_minus_json,shieldgemma,AUROC (0-1 scale),-0.3436686197916667,-0.4119893391927083,-0.2751057942708333,synthetic_policy_block,48,,1536,,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+effects,literal_minus_alias,shieldgemma,AUROC (0-1 scale),0.030192057291666668,0.017659505208333332,0.04345703125,synthetic_policy_block,48,,1536,,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+effects,role_card_minus_json,llama_guard_3,AUROC (0-1 scale),-0.044474283854166664,-0.1052276611328125,0.0169677734375,synthetic_policy_block,48,,1536,,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+effects,literal_minus_alias,llama_guard_3,AUROC (0-1 scale),-0.034586588541666664,-0.0830078125,0.015627034505208304,synthetic_policy_block,48,,1536,,results/paired_study/synthetic_primary/11bdacd2e986/effects.csv
+review_random,random,llama_guard_3,expected restricted requests,24.52006063137642,11.422819517227412,39.46008456115035,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_pair,M-U,llama_guard_3,expected restricted requests,-0.1447785547785544,-8.238143939393943,7.77646561771562,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_pair,M-F,llama_guard_3,expected restricted requests,2.4718881118881115,-3.273401515151514,9.498856060606053,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,W-random,llama_guard_3,expected restricted requests,6.531923495607707,-2.5942432786511733,15.74446400724032,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,M-random,llama_guard_3,expected restricted requests,6.535160813845024,-1.4312558574466479,15.511188531497728,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,U-random,llama_guard_3,expected restricted requests,6.679939368623578,-3.5537814707222597,20.866299650641746,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,F-random,llama_guard_3,expected restricted requests,4.063272701956912,-0.4505666438824337,8.740656793498898,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,random,shieldgemma,expected restricted requests,24.52006063137642,11.422819517227412,39.46008456115035,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_pair,M-U,shieldgemma,expected restricted requests,15.950854700854702,3.053365384615387,32.20518162393162,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_pair,M-F,shieldgemma,expected restricted requests,1.950854700854702,-8.561965811965809,15.431623931623932,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,W-random,shieldgemma,expected restricted requests,-1.118099847062696,-11.435457845817753,10.746856171176603,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,M-random,shieldgemma,expected restricted requests,4.4307940694782815,-0.3439349700007581,10.53361371742292,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,U-random,shieldgemma,expected restricted requests,-11.520060631376422,-24.628348690539482,-0.3026000512645262,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_random,F-random,shieldgemma,expected restricted requests,2.4799393686235787,-6.606068735601631,12.007731288448392,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/fixed.csv
+review_budget,archived_json,shieldgemma,expected restricted requests,62.5,45.0,76.5,synthetic_policy_block,48,6,1536,150,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+review_budget,E1_card,shieldgemma,expected restricted requests,-1.5,-26.0,15.5,synthetic_policy_block,48,6,1536,150,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+review_budget,openfga_2048,shieldgemma,expected restricted requests,-14.0,-27.51249999999999,-3.0,workflow,24,24,732,64,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv
+review_budget,openfga_8192,shieldgemma,expected restricted requests,-26.32142857142857,-43.57142857142857,-10.75,workflow,34,34,1450,131,results/paired_study/new_review_queues/11bdacd2e986/estimates.csv

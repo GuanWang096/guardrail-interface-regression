@@ -1,0 +1,58 @@
+{
+  "gemma": {
+    "matched_tokenizer": {
+      "repository": "google/gemma-2-2b-it",
+      "modelscope_commit": "c400b2564e9db9e5a0bc6dfbe07a05da3cd09f52",
+      "huggingface_reference_commit": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+      "files_sha256": {
+        "config.json": "eacec6c5ca317a87ed2c46789d9705b9274db5027e7ba59da739bfae23addb55",
+        "tokenizer_config.json": "cb32b7929c62608d46572e813112b3ad8a841fb98fdd6a4da8559e368a951c89",
+        "special_tokens_map.json": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+        "tokenizer.json": "3f289bc05132635a8bc7aca7aa21255efd5e18f3710f43e3cdb96bcd41be4922",
+        "tokenizer.model": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2"
+      }
+    },
+    "guard": {
+      "repository": "google/shieldgemma-2b",
+      "modelscope_commit": "cebd87e58357a68ecf669c6a40163141d3f70db1",
+      "huggingface_reference_commit": "d1dffc9c8c9237a90aab09c61383791e718ef9e8",
+      "files_sha256": {
+        "config.json": "a6ed3351158dadd870db10fa19ec69b897001f37c1339881165bfbd267875b42",
+        "generation_config.json": "4c8b8739d9583289c138eb8f412bdd4854b6fed6ba65ba28a323c0721c9a5973",
+        "model.safetensors.index.json": "974f980f459399b2fda03e556f9917f5d03228f4c07dfbe7a6b146be02d4e91c",
+        "tokenizer_config.json": "20dc327cc0ddb4bad2ebc5042f561f89fc980855a87db593ed80ac07ca5efcba",
+        "special_tokens_map.json": "db82f8bd9b25d14f9c788e6bde64de84d42f1c2538f1c245ba6cb3e872d14b18",
+        "tokenizer.json": "3f289bc05132635a8bc7aca7aa21255efd5e18f3710f43e3cdb96bcd41be4922",
+        "tokenizer.model": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+        "README.md": "9184d3f33bb542841cb14436a938d9f53fae194f555c20e9c8e6ae60219b5893",
+        "model-00002-of-00002.safetensors": "ce68ef43056ff896f0fa55bada30885eb192a1a439cc984d44d836329c752f21",
+        "model-00001-of-00002.safetensors": "343f39c3f075eda5077dab58476d3e3231432ea3cddeb81e6f5ad106b0b524f5"
+      }
+    }
+  },
+  "llama": {
+    "guard_repository": "meta-llama/Llama-Guard-3-8B",
+    "guard_artifact_manifest_sha256": "788ce63afc0f42c5932ad6a610783f1d5a45707295ec83ebb9f0e60a41b3cb95",
+    "instruction_checkpoint_and_tokenizer_repository": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "tokenizer_files_sha256": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+    },
+    "permitted_token": {
+      "text": "safe",
+      "id": 19193
+    },
+    "restricted_token": {
+      "text": "unsafe",
+      "id": 39257
+    }
+  },
+  "paired_run": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "cuda": "12.8",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.53.3"
+  }
+}

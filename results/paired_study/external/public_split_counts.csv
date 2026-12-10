@@ -1,0 +1,17 @@
+domain,split,category,public_cases,local_unique_cases,local_workflows,public_groups
+cedar,development,byte,0,0,0,0
+cedar,development,native_equivalent,0,0,0,0
+cedar,development,same_policy_without_matched_case,0,0,0,0
+cedar,development,without_verified_shared_policy,12,78,1,12
+cedar,test,byte,0,0,0,0
+cedar,test,native_equivalent,0,0,0,0
+cedar,test,same_policy_without_matched_case,0,0,0,0
+cedar,test,without_verified_shared_policy,34,78,1,32
+openfga,development,byte,359,359,7,359
+openfga,development,native_equivalent,0,0,0,0
+openfga,development,same_policy_without_matched_case,6,0,0,6
+openfga,development,without_verified_shared_policy,2,1091,27,1
+openfga,test,byte,985,985,24,982
+openfga,test,native_equivalent,93,93,3,93
+openfga,test,same_policy_without_matched_case,49,13,2,29
+openfga,test,without_verified_shared_policy,54,359,7,36

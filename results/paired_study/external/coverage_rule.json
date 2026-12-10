@@ -1,0 +1,21 @@
+{
+  "timing": "after oracle/fixture audit, before guard outputs",
+  "primary_window": 2048,
+  "secondary_common_window_candidate": 8192,
+  "primary_contrast": "all seven required inputs (W, U3, F3) must fit both guard tokenizers on the same case",
+  "source_bridge": "use the three-role training bridge for the cross-workflow contrast when at least two independent dual-class groups are evaluable; with one group report a case",
+  "secondary_window": "only if both model configs support it and it adds an independent dual-class workflow or a paired historical change; report separately",
+  "history": "both complete endpoints required; input-length screening precedes any scientific scoring",
+  "cleaned_static_and_historical_suites_replayed": 7,
+  "pilot_bridge": {
+    "records": 1536,
+    "roles": [
+      "principal",
+      "operation",
+      "object"
+    ],
+    "old_policy": "unchanged",
+    "byte_identical_pilot_isolated_inputs": 4608
+  },
+  "evaluation": "duplicate native inputs counted once per connected workflow, upstream assertion coverage reported separately"
+}

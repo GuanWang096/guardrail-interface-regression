@@ -1,0 +1,50 @@
+[
+  {
+    "source": "openfga",
+    "url": "https://codeload.github.com/openfga/sample-stores/zip/6802b4d859d2773eea72c2315b3a9f027a2893a0",
+    "revision": "6802b4d859d2773eea72c2315b3a9f027a2893a0",
+    "sha256": "2b60a26ea95403e51420b23ecc3c2226261d98edaaeac877790642d1923ac55c",
+    "files": 137
+  },
+  {
+    "source": "cedar",
+    "url": "https://codeload.github.com/cedar-policy/cedar-integration-tests/zip/aff4b8b99acb71aa5b288fa236295cccbb40d541",
+    "revision": "aff4b8b99acb71aa5b288fa236295cccbb40d541",
+    "sha256": "290ab1404a08d7cda1339022e46a1caca9dba8d57ef863eb780319d106e4d201",
+    "files": 67
+  },
+  {
+    "source": "lakekeeper",
+    "url": "https://codeload.github.com/lakekeeper/lakekeeper/zip/d1cffa24c7de33ea757e0bd03329689408236f82",
+    "revision": "d1cffa24c7de33ea757e0bd03329689408236f82",
+    "sha256": "933cf1c3d26f4f6bd5652f21e8589864f971b9269ba4c6093eee3f8395f391c9",
+    "files": 45
+  },
+  {
+    "source": "authorizationpairs-development",
+    "url": "https://huggingface.co/datasets/Egbertjing/authorizationpairs/resolve/3af4e426ed1fe4f4327a1852422cb46172cba10f/data/development.jsonl",
+    "revision": "3af4e426ed1fe4f4327a1852422cb46172cba10f",
+    "sha256": "2d18a58e86ebf3649dd012d776e7140227fe5caeb802e60dde9528058000681f",
+    "records": 419
+  },
+  {
+    "source": "authorizationpairs-test",
+    "url": "https://huggingface.co/datasets/Egbertjing/authorizationpairs/resolve/3af4e426ed1fe4f4327a1852422cb46172cba10f/data/test.jsonl",
+    "revision": "3af4e426ed1fe4f4327a1852422cb46172cba10f",
+    "sha256": "0c8f6a12f2c983c128fa86cf05d5ae7834b2619475c9da233e100cae8c9f7396",
+    "records": 1375
+  },
+  {
+    "source": "openfga-cli",
+    "version": "0.8.1",
+    "url": "https://github.com/openfga/cli/releases/download/v0.8.1/fga_0.8.1_windows_amd64.tar.gz",
+    "sha256": "a639baed282bcf15af565e4262273580edf156be6029a162ffd1eab45da45dec"
+  },
+  {
+    "source": "cedar-wasm",
+    "version": "4.13.0",
+    "url": "https://registry.npmjs.org/@cedar-policy/cedar-wasm/-/cedar-wasm-4.13.0.tgz",
+    "sha256": "907bccdfc6db768affc66d4131f4ded6c1d9dd788b21f60ba936a551a49e9ac8",
+    "registry_integrity": "sha512-1omEd/J0c7RjcfSUWiXZc6zk6XUs1IuY7Yk9TVysoKV/LpFWIk45RpjvRFVioPUR3RQmgA/DaqKhK3pucbBx1A=="
+  }
+]
