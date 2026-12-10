@@ -70,7 +70,7 @@ def draw_figures(output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("task", choices=("verify", "request", "analysis", "figures", "diagrams", "all"),
+    parser.add_argument("task", choices=("verify", "request", "renderer", "analysis", "figures", "diagrams", "all"),
                         nargs="?", default="all")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "output",
                         help="Parent directory for generated figures or slides")
@@ -84,6 +84,8 @@ def main():
     if args.task in ("analysis", "all"):
         for script in ("replay_sensitivities", "replay_paired", "replay_transfer"):
             run(f"replay/{script}.py")
+    if args.task in ("renderer", "analysis", "all"):
+        run("replay/replay_renderer_terms.py")
     if args.task in ("figures", "all"):
         draw_figures(output / "figures")
     if args.task == "diagrams":

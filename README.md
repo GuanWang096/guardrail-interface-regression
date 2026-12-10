@@ -24,6 +24,11 @@ The console identifies each comparison and reports mismatches as errors. Generat
 
 ## Find the evidence for a research question
 
+To reproduce the exploratory renderer diagnostic (main Table 3 and Supplement S1), run
+`python reproduce.py renderer`. The replay pairs the same 1,536 requests across both renderings
+and reports both guards, including the reciprocal exchange and the subset without mixed-verdict
+field-score ties. The [data and instructions](results/renderer_terms/README.md) specify the row order and contrasts.
+
 | Manuscript question | What can be checked | Where to start |
 | --- | --- | --- |
 | RQ1. Can the guard rank restricted requests when each field is balanced? | Four checkpoints, 4,608 C1 requests per checkpoint, six planned contrasts and 10,000 stored block draws. The full-record focus and single-field controls are separately identified. | [C1 reference tests](replay/c1_holm.csv) · [Scores, controls and draws](results/controlled_study/deterministic_v2/confirmatory_analysis/) · [Focus follow-up](results/controlled_study/whole_focus/) |

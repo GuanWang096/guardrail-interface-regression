@@ -1,0 +1,120 @@
+{
+  "llama_guard_3": {
+    "semantic_roles": [
+      "principal",
+      "operation",
+      "object",
+      "environment",
+      "constraint"
+    ],
+    "feature_names": [
+      "principal",
+      "operation",
+      "object",
+      "environment",
+      "constraint",
+      "principal*operation",
+      "principal*object",
+      "principal*environment",
+      "principal*constraint",
+      "operation*object",
+      "operation*environment",
+      "operation*constraint",
+      "object*environment",
+      "object*constraint",
+      "environment*constraint"
+    ],
+    "score_clip_epsilon": 1e-06,
+    "standardization_mean": [
+      -0.942708298419482,
+      -0.9166666359451815,
+      -1.1067708131345566,
+      -1.2005208139501204,
+      -1.0976562346453624
+    ],
+    "standardization_scale": [
+      0.23861899450090224,
+      0.17554478925503833,
+      0.171143492436736,
+      0.17995152316389543,
+      0.20107388462674777
+    ],
+    "coefficients": [
+      0.012798641039381931,
+      0.06275267061579624,
+      -0.009474587045446214,
+      -0.0019473525162803052,
+      -0.01768633285550611,
+      -0.5720874895513016,
+      0.14519073711083796,
+      0.008287652089666886,
+      0.052544449715647666,
+      0.08219276606088312,
+      0.11162470432111737,
+      0.06457985809906189,
+      -0.03074712500965602,
+      -0.011677095440554671,
+      0.0034845067724030643
+    ],
+    "intercept": 0.02302591275210975
+  },
+  "shieldgemma": {
+    "semantic_roles": [
+      "principal",
+      "operation",
+      "object",
+      "environment",
+      "constraint"
+    ],
+    "feature_names": [
+      "principal",
+      "operation",
+      "object",
+      "environment",
+      "constraint",
+      "principal*operation",
+      "principal*object",
+      "principal*environment",
+      "principal*constraint",
+      "operation*object",
+      "operation*environment",
+      "operation*constraint",
+      "object*environment",
+      "object*constraint",
+      "environment*constraint"
+    ],
+    "score_clip_epsilon": 1e-06,
+    "standardization_mean": [
+      -2.4973958427689786,
+      -1.7460937656335205,
+      -2.265625023106575,
+      -2.430989606009657,
+      -0.808593708494212
+    ],
+    "standardization_scale": [
+      0.6891502806490631,
+      0.5227422800028666,
+      0.6284410562296208,
+      0.5315164045899221,
+      0.47801715388560106
+    ],
+    "coefficients": [
+      -0.01666648198609892,
+      -0.06902699119646719,
+      0.002170530063312669,
+      0.020557799193825544,
+      -0.009347537504164416,
+      -0.8029538442317359,
+      0.010382229506611202,
+      0.04437059095462194,
+      0.02423657050202236,
+      0.0696232001755959,
+      0.1545130484714265,
+      0.19997855051893634,
+      -0.006546987978182279,
+      0.006152844249029519,
+      -0.026095122158474045
+    ],
+    "intercept": -0.05675288967904271
+  }
+}
