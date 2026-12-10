@@ -1,4 +1,4 @@
-"""Replay the Appendix B bulletin request from its archived view scores on CPU."""
+"""Replay the bulletin request in Supplementary Section S2 from its archived view scores on CPU."""
 
 import argparse
 import hashlib

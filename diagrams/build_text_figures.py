@@ -913,7 +913,7 @@ def fig_study(slide):
         123.5,
         288.0,
         6.8,
-        [[("HFR uses a locally fitted field decoder evaluated on held-out scenario groups (Appendix C).", {"color": MUTED})]],
+        [[("HFR uses a locally fitted field decoder evaluated on held-out scenario groups (Supplementary Section S3).", {"color": MUTED})]],
         size=SMALL,
         name="HFR note",
     )

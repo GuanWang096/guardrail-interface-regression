@@ -16,12 +16,12 @@ All reference PDFs open directly. Data-figure PDFs were archived with the manusc
 | 10 | [Construction of the native workflow cohorts](../diagrams/workflow_design.pdf) | [Editable deck, slide 4](../diagrams/framework_sketches.pptx) |
 | 11 | [Distribution of results across OpenFGA workflows](reference/workflow_spread.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
 | 12 | [Restricted requests found under review quotas](reference/review_budget.pdf) | [Data](source_data.csv) · [Python](plot_results.py) |
-| A.1 | [Transfer to new permission graphs and within-generator refits](reference/generator_transfer.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
-| B.1 | [Historical Lakekeeper verdicts and score movement](reference/native_history.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
-| C.1 | [Review yield at fixed input-token budgets](reference/token_budget.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
-| C.2 | [Token accounting under alternative reuse settings](reference/token_reuse.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
-| C.3 | [Review precision under alternative prevalences](reference/prevalence.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
-| C.4 | [Grouped HFR sensitivity results](reference/curated_bounds.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
+| S1 | [Transfer to new permission graphs and within-generator refits](reference/generator_transfer.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
+| S2 | [Historical Lakekeeper verdicts and score movement](reference/native_history.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
+| S3 | [Review yield at fixed input-token budgets](reference/token_budget.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
+| S4 | [Token accounting under alternative reuse settings](reference/token_reuse.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
+| S5 | [Review precision under alternative prevalences](reference/prevalence.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
+| S6 | [Grouped HFR sensitivity results](reference/curated_bounds.pdf) | [Data](evidence_data.csv) · [Python](plot_evidence.py) |
 
 The [secondary checks](revision_checks.csv) give workflow, leave-one-out and policy-edit statistics used to interpret the plots. The [corresponding script](revision_checks.py) regenerates them from the frozen data. Each plotted estimate with a source-path column points to a file inside this package.
 
