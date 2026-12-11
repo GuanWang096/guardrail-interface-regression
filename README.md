@@ -1,6 +1,6 @@
 # Guardrail interface regression tests
 
-Replication materials for **Regression testing of language-model guardrail interfaces for structured requests under format changes, permission edits and review quotas**.
+Replication materials for **Regression testing of scoring interfaces for language-model guardrails when request formats or access permissions change**.
 
 The tests follow the same structured request through a format change or a permission edit, then ask which requests reach a reviewer at a fixed quota. The package contains frozen scores and decisions, CPU analyses, source tables for the figures and the editable diagrams. Start with one bulletin request to see the inputs, four interface scores and before/after decisions.
 
